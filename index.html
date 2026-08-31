@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A professional task management and reminder application">
+    <title>TaskFlow | Smart To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<main class="app-wrapper">
+
+    <section class="container">
+
+        <header class="app-header">
+
+            <div class="brand">
+                <div class="brand-icon">
+                    ✓
+                </div>
+
+                <div>
+                    <h1>TaskFlow</h1>
+                    <p>Organize your day. Get things done.</p>
+                </div>
+            </div>
+
+            <div class="header-badge">
+                <span class="status-dot"></span>
+                Stay Productive
+            </div>
+
+        </header>
+
+        <div class="welcome-section">
+            <h2>Manage Your Tasks</h2>
+            <p>
+                Add tasks, set priorities, schedule reminders,
+                and stay on top of your day.
+            </p>
+        </div>
+
+        <div class="search-box">
+
+            <span class="search-icon">⌕</span>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search tasks, categories, priorities or tags..."
+                autocomplete="off"
+            >
+
+        </div>
+
+        <section class="task-form">
+
+            <div class="form-header">
+                <div>
+                    <h2>Create New Task</h2>
+                    <p>Add everything you need to accomplish.</p>
+                </div>
+
+                <div class="form-icon">
+                    +
+                </div>
+            </div>
+
+            <div class="input-box">
+
+                <div class="input-group task-field">
+
+                    <label for="taskInput">
+                        Task Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="taskInput"
+                        placeholder="What needs to be done?"
+                        autocomplete="off"
+                    >
+
+                </div>
+
+                <div class="input-group">
+
+                    <label for="category">
+                        Category
+                    </label>
+
+                    <select id="category">
+
+                        <option value="Work">
+                            Work
+                        </option>
+
+                        <option value="Study">
+                            Study
+                        </option>
+
+                        <option value="Personal">
+                            Personal
+                        </option>
+
+                        <option value="Shopping">
+                            Shopping
+                        </option>
+
+                        <option value="Other">
+                            Other
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label for="priority">
+                        Priority
+                    </label>
+
+                    <select id="priority">
+
+                        <option value="Low">
+                            Low Priority
+                        </option>
+
+                        <option value="Medium">
+                            Medium Priority
+                        </option>
+
+                        <option value="High">
+                            High Priority
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="input-group">
+
+                    <label for="dueDate">
+                        Due Date
+                    </label>
+
+                    <input
+                        type="date"
+                        id="dueDate"
+                    >
+
+                </div>
+
+                <div class="input-group">
+
+                    <label for="tagInput">
+                        Tag
+                    </label>
+
+                    <input
+                        type="text"
+                        id="tagInput"
+                        placeholder="e.g. urgent"
+                        autocomplete="off"
+                    >
+
+                </div>
+
+                <div class="input-group reminder-field">
+
+                    <label for="reminder">
+                        Reminder
+                        <span>🔔</span>
+                    </label>
+
+                    <input
+                        type="datetime-local"
+                        id="reminder"
+                    >
+
+                </div>
+
+                <button id="addBtn" type="button">
+
+                    <span class="add-icon">+</span>
+
+                    Add Task
+
+                </button>
+
+            </div>
+
+        </section>
+
+        <section class="task-dashboard">
+
+            <div class="dashboard-top">
+
+                <div>
+                    <span class="section-label">
+                        YOUR TASKS
+                    </span>
+
+                    <h2>Task Overview</h2>
+                </div>
+
+                <div class="task-counter-box">
+                    <span id="taskCounter">
+                        Total Tasks: 0
+                    </span>
+                </div>
+
+            </div>
+
+            <div class="filters">
+
+                <button
+                    class="filter active"
+                    data-filter="all"
+                    type="button"
+                >
+                    All Tasks
+                </button>
+
+                <button
+                    class="filter"
+                    data-filter="active"
+                    type="button"
+                >
+                    Active
+                </button>
+
+                <button
+                    class="filter"
+                    data-filter="done"
+                    type="button"
+                >
+                    Completed
+                </button>
+
+            </div>
+
+            <ul id="taskList"></ul>
+
+        </section>
+
+        <footer class="app-footer">
+
+            <div class="footer-line"></div>
+
+            <p>
+                TaskFlow helps you stay organized and focused.
+            </p>
+
+            <span>
+                Your tasks are saved automatically.
+            </span>
+
+        </footer>
+
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
